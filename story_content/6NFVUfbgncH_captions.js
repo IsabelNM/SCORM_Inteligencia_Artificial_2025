@@ -1,0 +1,1 @@
+window.globalLoadJsAsset('story_content/6NFVUfbgncH_captions.js', {"captions":[{"langCode":"es","data":"WEBVTT%0D%0A%0D%0ANOTE%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.105.35604.0%0D%0A%0D%0A00:00:00.150%20--%3E%2000:00:02.926%0D%0A%C2%A1Encantada!%0D%0A%C2%A1Comenzemos%20con%20la%20formaci%C3%B3n!%0D%0A%0D%0A"}]})
