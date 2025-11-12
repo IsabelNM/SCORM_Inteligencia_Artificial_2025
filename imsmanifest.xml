@@ -10,11 +10,11 @@
     <schemaversion>2004 4th Edition</schemaversion>
     <adlcp:location>metadata.xml</adlcp:location>
   </metadata>
-  <organizations default="CURSO_IA_SCORM_2024_v2_ORG">
-    <organization identifier="CURSO_IA_SCORM_2024_v2_ORG" adlseq:objectivesGlobalToSystem="false">
-      <title>CURSO_IA_SCORM_2024_v2</title>
+  <organizations default="CURSO_IA_SCORM_2024_v3_ORG">
+    <organization identifier="CURSO_IA_SCORM_2024_v3_ORG" adlseq:objectivesGlobalToSystem="false">
+      <title>CURSO_IA_SCORM_2024_v3</title>
       <item identifier="Curso_IA_SCO" identifierref="_Curso_IA_RES" isvisible="true">
-        <title>CURSO_IA_SCORM_2024_v2</title>
+        <title>CURSO_IA_SCORM_2024_v3</title>
         <imsss:sequencing>
           <imsss:deliveryControls tracked="true" completionSetByContent="true" objectiveSetByContent="true" />
         </imsss:sequencing>
